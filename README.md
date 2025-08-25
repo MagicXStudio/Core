@@ -1,5 +1,8 @@
 # Castle Core
 
+Castle.Core
+
+
 <img align="right" src="docs/images/castle-logo.png">
 
 Castle Core provides common Castle Project abstractions including logging services. It also features **Castle DynamicProxy** a lightweight runtime proxy generator, and **Castle DictionaryAdapter**.
